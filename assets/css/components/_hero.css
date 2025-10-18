@@ -1,0 +1,53 @@
+/* ========== HERO SECTION ========== */
+
+.hero {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--space-xl);
+  padding: var(--space-2xl) var(--space-lg);
+  background-color: #fafafa;
+}
+
+.hero-content {
+  flex: 1;
+}
+
+.hero-content h1 {
+  font-size: var(--text-5xl);
+  color: var(--color-text);
+  margin-bottom: var(--space-md);
+}
+
+.hero-content p {
+  font-size: var(--text-lg);
+  color: var(--color-muted);
+  margin-bottom: var(--space-lg);
+  max-width: 500px;
+}
+
+.hero-content .btn {
+  font-size: var(--text-base);
+}
+
+.hero-img {
+  flex: 1;
+}
+
+.hero-img img {
+  width: 100%;
+  border-radius: var(--radius-md);
+}
+
+@media (max-width: 768px) {
+  .hero {
+    flex-direction: column;
+    text-align: center;
+  }
+  .hero-content {
+    order: 2;
+  }
+  .hero-img {
+    order: 1;
+  }
+}

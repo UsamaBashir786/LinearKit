@@ -1,0 +1,62 @@
+:root {
+  /* -----------------------------------
+     ⚙️ Transition Durations
+     (Keep short for snappy UI)
+  ----------------------------------- */
+  --duration-fast: 150ms;
+  --duration-normal: 300ms;
+  --duration-slow: 500ms;
+  --duration-extra-slow: 800ms;
+
+  /* -----------------------------------
+     🧭 Easing Curves (Material Design)
+  ----------------------------------- */
+  --ease-in: cubic-bezier(0.4, 0, 1, 1);
+  --ease-out: cubic-bezier(0, 0, 0.2, 1);
+  --ease-in-out: cubic-bezier(0.4, 0, 0.2, 1);
+  --ease-bounce: cubic-bezier(0.34, 1.56, 0.64, 1);
+  --ease-smooth: cubic-bezier(0.22, 1, 0.36, 1);
+
+  /* -----------------------------------
+     💨 Motion Transforms
+  ----------------------------------- */
+  --motion-scale-sm: scale(0.98);
+  --motion-scale-md: scale(1.05);
+  --motion-scale-lg: scale(1.1);
+  --motion-lift-sm: translateY(-2px);
+  --motion-lift-md: translateY(-4px);
+  --motion-lift-lg: translateY(-6px);
+
+  /* -----------------------------------
+     🌀 Default Animation Durations
+  ----------------------------------- */
+  --fade-duration: 0.3s;
+  --slide-duration: 0.4s;
+  --zoom-duration: 0.5s;
+  --spin-duration: 1s;
+}
+
+
+/* Fade In */
+@keyframes fade-in {
+  from { opacity: 0; }
+  to { opacity: 1; }
+}
+
+/* Slide Up */
+@keyframes slide-up {
+  from { transform: translateY(20px); opacity: 0; }
+  to { transform: translateY(0); opacity: 1; }
+}
+
+/* Zoom In */
+@keyframes zoom-in {
+  from { transform: scale(0.95); opacity: 0; }
+  to { transform: scale(1); opacity: 1; }
+}
+
+/* Rotate Spin */
+@keyframes spin {
+  from { transform: rotate(0deg); }
+  to { transform: rotate(360deg); }
+}

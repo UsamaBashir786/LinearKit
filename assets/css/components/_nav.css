@@ -1,0 +1,105 @@
+/* ========== NAV COMPONENT ========== */
+
+.navbar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  background-color: var(--color-bg);
+  padding: var(--space-md) var(--space-lg);
+  box-shadow: var(--shadow-sm);
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+  backdrop-filter: blur(8px);
+  background-color: rgba(255, 255, 255, 0.85);
+}
+
+.navbar-logo img {
+  height: 40px;
+  width: auto;
+  display: block;
+}
+
+.navbar-links {
+  display: flex;
+  gap: var(--space-md);
+  align-items: center;
+  transition: all 0.3s ease;
+}
+
+.navbar-links a {
+  font-weight: 500;
+  color: var(--color-text);
+  transition: var(--transition);
+  position: relative;
+}
+
+/* Underline hover effect */
+.navbar-links a::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  bottom: -4px;
+  width: 0%;
+  height: 2px;
+  background-color: var(--color-primary);
+  transition: width 0.3s ease;
+}
+
+.navbar-links a:hover {
+  color: var(--color-primary);
+}
+
+.navbar-links a:hover::after {
+  width: 100%;
+}
+
+/* Toggle Button (for mobile) */
+.navbar-toggle {
+  display: none;
+  cursor: pointer;
+  font-size: var(--text-2xl);
+  color: var(--color-text);
+  transition: var(--transition);
+}
+
+.navbar-toggle:hover {
+  color: var(--color-primary);
+}
+
+/* ========== MOBILE NAVIGATION ========== */
+@media (max-width: 768px) {
+  .navbar-links {
+    position: absolute;
+    top: 100%;
+    right: 0;
+    width: 100%;
+    flex-direction: column;
+    background-color: var(--color-bg);
+    box-shadow: var(--shadow-md);
+    padding: var(--space-md);
+    display: none;
+    transform-origin: top;
+  }
+
+  .navbar-links.active {
+    display: flex;
+    animation: dropdown 0.3s ease forwards;
+  }
+
+  .navbar-toggle {
+    display: block;
+  }
+}
+
+/* ========== ANIMATIONS ========== */
+@keyframes dropdown {
+  0% {
+    opacity: 0;
+    transform: scaleY(0.9);
+  }
+  100% {
+    opacity: 1;
+    transform: scaleY(1);
+  }
+}

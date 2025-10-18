@@ -1,0 +1,40 @@
+:root {
+  /* -------------------------------
+     🎯 Brand Identity Colors
+  -------------------------------- */
+  --brand-primary: #4f46e5; /* Deep Indigo */
+  --brand-secondary: #9333ea; /* Purple Accent */
+  --brand-accent: #f59e0b; /* Amber Glow */
+  --brand-success: #10b981; /* Green */
+  --brand-error: #ef4444; /* Red */
+  --brand-warning: #fbbf24; /* Yellow */
+  --brand-info: #3b82f6; /* Blue */
+
+  /* -------------------------------
+     🩶 Neutral Palette
+  -------------------------------- */
+  --neutral-50: #f9fafb;
+  --neutral-100: #f3f4f6;
+  --neutral-200: #e5e7eb;
+  --neutral-300: #d1d5db;
+  --neutral-400: #9ca3af;
+  --neutral-500: #6b7280;
+  --neutral-600: #4b5563;
+  --neutral-700: #374151;
+  --neutral-800: #1f2937;
+  --neutral-900: #111827;
+
+  /* -------------------------------
+     🖌 Gradients
+  -------------------------------- */
+  --gradient-primary: linear-gradient(135deg, var(--brand-primary) 0%, var(--brand-secondary) 100%);
+  --gradient-accent: linear-gradient(135deg, var(--brand-accent) 0%, var(--brand-secondary) 100%);
+  --gradient-surface: linear-gradient(145deg, #ffffff 0%, #f3f4f6 100%);
+
+  /* -------------------------------
+     🧊 Glassmorphism Utilities
+  -------------------------------- */
+  --glass-bg: rgba(255, 255, 255, 0.1);
+  --glass-border: 1px solid rgba(255, 255, 255, 0.2);
+  --glass-blur: blur(16px);
+}

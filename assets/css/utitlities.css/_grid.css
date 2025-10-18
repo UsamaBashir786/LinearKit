@@ -1,0 +1,15 @@
+/* ========== GRID UTILITIES ========== */
+
+.grid { display: grid; }
+
+.grid-2 { grid-template-columns: repeat(2, 1fr); }
+.grid-3 { grid-template-columns: repeat(3, 1fr); }
+.grid-4 { grid-template-columns: repeat(4, 1fr); }
+
+.grid-gap-sm { gap: var(--space-sm); }
+.grid-gap-md { gap: var(--space-md); }
+.grid-gap-lg { gap: var(--space-lg); }
+
+.place-center { place-items: center; }
+.place-start { place-items: start; }
+.place-end { place-items: end; }

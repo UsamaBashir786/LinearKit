@@ -1,0 +1,9 @@
+[data-theme="modern"] {
+  --color-bg: linear-gradient(135deg, #4f46e5 0%, #9333ea 100%);
+  --color-card-bg: rgba(255, 255, 255, 0.1);
+  --color-text: #ffffff;
+  --color-accent: #f472b6;
+  --glass-bg: rgba(255, 255, 255, 0.15);
+  --glass-border: 1px solid rgba(255, 255, 255, 0.25);
+  backdrop-filter: blur(16px);
+}

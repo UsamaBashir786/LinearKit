@@ -1,0 +1,75 @@
+/* =========================================================
+   🎨 ROYAL CODE - MAIN STYLES IMPORT FILE
+   Description: Central import file for all CSS modules
+   Author: Usama Bashir (Royal Code)
+   Email: usama.royalcode@gmail.com
+   ========================================================= */
+
+/* ===================================
+   BASE LAYER
+   Foundation styles: resets, variables, typography, global
+   =================================== */
+@import url("base/_reset.css");
+@import url("base/_variables.css");
+@import url("base/_typography.css");
+@import url("base/_global.css");
+
+/* ===================================
+   LAYOUT LAYER
+   Structural components: containers, headers, footers, sections
+   =================================== */
+@import url("layout/_container.css");
+@import url("layout/_header.css");
+@import url("layout/_footer.css");
+@import url("layout/_section.css");
+@import url("layout/_responsive.css");
+
+/* ===================================
+   COMPONENTS LAYER
+   Reusable UI components: buttons, cards, forms, modals
+   =================================== */
+@import url("components/_buttons.css");
+@import url("components/_cards.css");
+@import url("components/_forms.css");
+@import url("components/_modals.css");
+@import url("components/_nav.css");
+@import url("components/_hero.css");
+
+/* ===================================
+   UTILITIES LAYER
+   Helper classes: spacing, flex, grid, shadows, animations
+   =================================== */
+@import url("utilities/_spacing.css");
+@import url("utilities/_flex.css");
+@import url("utilities/_grid.css");
+@import url("utilities/_alignment.css");
+@import url("utilities/_borders.css");
+@import url("utilities/_shadows.css");
+@import url("utilities/_text.css");
+@import url("utilities/_animations.css");
+
+/* ===================================
+   THEMES LAYER
+   Theme definitions and switcher styles
+   =================================== */
+@import url("themes/_palette.css");
+@import url("themes/_typography-theme.css");
+@import url("themes/_spacing-theme.css");
+@import url("themes/_elevation-theme.css");
+@import url("themes/_motion-theme.css");
+@import url("themes/_light.css");
+@import url("themes/_dark.css");
+@import url("themes/_modern.css");
+@import url("themes/_theme-switcher.css");
+
+/* ===================================
+   📝 IMPORT ORDER EXPLANATION
+   
+   1. BASE - Must come first to establish foundation
+   2. LAYOUT - Defines page structure
+   3. COMPONENTS - Builds reusable UI elements
+   4. UTILITIES - Provides quick styling helpers
+   5. THEMES - Must come last to override with theme colors
+   
+   ⚠️ DO NOT CHANGE THE ORDER - Dependencies matter!
+   =================================== */

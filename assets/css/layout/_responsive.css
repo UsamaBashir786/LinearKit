@@ -1,0 +1,59 @@
+/* ========== RESPONSIVE BREAKPOINTS ========== */
+
+/* Mobile First Design */
+
+/* ===== Small Mobile (max 480px) ===== */
+@media (max-width: 480px) {
+  .header-wrapper {
+    flex-direction: column;
+    height: auto;
+    padding: var(--space-md);
+  }
+
+  .nav-links {
+    flex-direction: column;
+    gap: var(--space-sm);
+    align-items: center;
+  }
+
+  .section-heading h2 {
+    font-size: var(--text-2xl);
+  }
+
+  .container {
+    padding: 0 var(--space-md);
+  }
+}
+
+/* ===== Tablet (max 768px) ===== */
+@media (max-width: 768px) {
+  .header-wrapper {
+    padding: 0 var(--space-md);
+  }
+
+  .section-heading h2 {
+    font-size: var(--text-2xl);
+  }
+
+  .footer-wrapper {
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  }
+}
+
+/* ===== Laptop (max 1024px) ===== */
+@media (max-width: 1024px) {
+  .header-wrapper {
+    padding: 0 var(--space-lg);
+  }
+
+  .section {
+    padding: var(--space-xl) 0;
+  }
+}
+
+/* ===== Large Screen ===== */
+@media (min-width: 1440px) {
+  .container {
+    max-width: 1340px;
+  }
+}
